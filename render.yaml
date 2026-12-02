@@ -1,0 +1,52 @@
+# Blueprint: https://render.com/docs/blueprint-spec
+# Render has no managed MySQL — attach an external MySQL and set env vars in the dashboard.
+services:
+  - type: web
+    name: st-business-ledger
+    runtime: node
+    plan: starter
+    region: singapore
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: LISTEN_HOST
+        value: 0.0.0.0
+      - key: ENSURE_ADMINS_ON_START
+        value: "1"
+      - key: MYSQL_HOST
+        sync: false
+      - key: MYSQL_PORT
+        value: "3306"
+      - key: MYSQL_USER
+        sync: false
+      - key: MYSQL_PASSWORD
+        sync: false
+      - key: MYSQL_DATABASE
+        value: st_ledger
+      - key: MYSQL_SSL
+        value: "1"
+      - key: ADMIN1_USER
+        value: shamim
+      - key: ADMIN1_PASSWORD
+        sync: false
+      - key: ADMIN1_NAME
+        value: Md. Shamim Ahmed
+      - key: ADMIN1_PHONE
+        sync: false
+      - key: ADMIN1_EMAIL
+        sync: false
+      - key: ADMIN2_USER
+        value: lamia
+      - key: ADMIN2_PASSWORD
+        sync: false
+      - key: ADMIN2_NAME
+        value: Lamia Tabassum
+      - key: ADMIN2_PHONE
+        sync: false
+      - key: ADMIN2_EMAIL
+        sync: false
+      - key: BACKUP_INTERVAL_HOURS
+        value: "24"

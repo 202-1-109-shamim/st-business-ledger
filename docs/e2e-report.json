@@ -1,0 +1,103 @@
+{
+ "checks": [
+  {
+   "name": "register shows pending message",
+   "ok": true
+  },
+  {
+   "name": "pending shop cannot log in",
+   "ok": true
+  },
+  {
+   "name": "admin approves shop via button",
+   "ok": true
+  },
+  {
+   "name": "admin backup via button",
+   "ok": true
+  },
+  {
+   "name": "admin verify backup button",
+   "ok": true
+  },
+  {
+   "name": "memo form live total (10 x 200 = 2,000)",
+   "ok": true,
+   "extra": "৳ ২,০০০"
+  },
+  {
+   "name": "memo created via UI",
+   "ok": true,
+   "extra": "মেমো / ইনভয়েস\nST Shoes & Leather Works\nST BUSINESS LEDGER • কাজের মেমো\nমেমো নং: M-0003\nতারিখ: ১০-১০-২০২৬\nকাস্টমার: রহিম উদ্দিন (C-001) • Rahim Shoes\n০১৭১১১১১১১১\nকাজ\tডজন\tরেট\tমোট\nস্ক্রিন মারা\t১০\t২০০\t২০"
+  },
+  {
+   "name": "memo PDF button downloads a real PDF",
+   "ok": true,
+   "extra": "/tmp/stl-e2e-rutyGM/dl/d1/memo-M-0003.pdf"
+  },
+  {
+   "name": "payment via UI then ledger shown",
+   "ok": true
+  },
+  {
+   "name": "statement PDF button downloads a real PDF",
+   "ok": true,
+   "extra": "/tmp/stl-e2e-rutyGM/dl/d2/statement-C-001.pdf"
+  },
+  {
+   "name": "report PDF button",
+   "ok": true
+  },
+  {
+   "name": "report CSV button",
+   "ok": true
+  },
+  {
+   "name": "shop data export button",
+   "ok": true
+  },
+  {
+   "name": "owner issues customer reset code",
+   "ok": true,
+   "extra": "JPSC2GUWF5"
+  },
+  {
+   "name": "customer resets password with code (UI)",
+   "ok": true
+  },
+  {
+   "name": "customer logs in with new password",
+   "ok": true
+  },
+  {
+   "name": "customer PDF statement button",
+   "ok": true
+  },
+  {
+   "name": "customer sees memo but no edit/void buttons",
+   "ok": true
+  },
+  {
+   "name": "no broken/dead buttons found by audit",
+   "ok": true,
+   "extra": []
+  },
+  {
+   "name": "no horizontal overflow on any screenshot",
+   "ok": true,
+   "extra": []
+  },
+  {
+   "name": "no unexpected console/page errors",
+   "ok": true,
+   "extra": []
+  }
+ ],
+ "errors": [],
+ "overflow": [],
+ "audit": {
+  "screensChecked": 21,
+  "onclickHandlersChecked": 169,
+  "broken": []
+ }
+}

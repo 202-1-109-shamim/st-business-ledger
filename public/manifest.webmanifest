@@ -1,0 +1,19 @@
+{
+  "name": "ST BUSINESS LEDGER",
+  "short_name": "ST Ledger",
+  "description": "দোকান ও কারখানার খাতা, মেমো ও পেমেন্ট",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b5d3b",
+  "theme_color": "#0b5d3b",
+  "lang": "bn",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
